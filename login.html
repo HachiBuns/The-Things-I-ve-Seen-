@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Log In — The Things I've Seen</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <section class="login-shell">
+    <div class="login-art">
+      <a class="brand" href="./index.html" aria-label="The Things I've Seen home">
+        <span class="brand-mark">✦</span><span class="brand-name">THE THINGS I'VE SEEN</span>
+      </a>
+      <div class="art-copy">
+        <span class="eyebrow">A personal horror archive</span>
+        <h1>Films that<br>stay with you.</h1>
+        <p>Sign in to manage the films I've seen and rated.</p>
+      </div>
+      <div class="art-foot">A PERSONAL ARCHIVE</div>
+    </div>
+    <div class="login-panel">
+      <div class="login-card">
+        <span class="eyebrow">Restricted area</span>
+        <h2>Sign in</h2>
+        <p>Registered users can manage movies, publishers, and subgenres.</p>
+        <form id="authForm" class="form-stack">
+          <label class="field"><span>Email address</span><input id="authEmail" type="email" autocomplete="username" required></label>
+          <label class="field"><span>Password</span><input id="authPassword" type="password" autocomplete="current-password" required></label>
+          <button id="authSubmit" class="button" type="submit">Log In to Manage Website</button>
+          <div id="authNotice" class="auth-notice" role="status" aria-live="polite"></div>
+        </form>
+        <div class="auth-switch">Want to browse? <a class="text-button" href="./index.html">Go to Home Page</a></div>
+      </div>
+    </div>
+  </section>
+  <script type="module" src="./login.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Manage — The Things I've Seen</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <section id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand" href="./index.html" aria-label="The Things I've Seen home">
+        <span class="brand-mark">✦</span><span class="brand-name">THE THINGS I'VE SEEN</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <p class="side-label">Collection</p>
+        <div class="nav-list">
+          <a class="nav-item" href="./index.html"><span class="nav-icon">⌂</span><span>Home</span></a>
+          <button class="nav-item active" type="button" data-view="movies"><span class="nav-icon">▤</span><span>Horror movies</span></button>
+          <button class="nav-item" type="button" data-view="publishers"><span class="nav-icon">◈</span><span>Publishers</span></button>
+          <button class="nav-item" type="button" data-view="subgenres"><span class="nav-icon">✳</span><span>Subgenres</span></button>
+        </div>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-chip"><span id="userAvatar" class="avatar">T</span><div class="user-details"><strong id="userEmail">Signed in</strong><span>Collection curator</span></div></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">The Things I've Seen</span><h1 id="topTitle">Horror movies</h1></div>
+        <div class="top-actions"><button id="logoutBtn" class="button secondary" type="button">Sign out</button></div>
+      </header>
+      <div class="content">
+        <div id="appNotice" class="notice hidden" role="status" aria-live="polite"></div>
+        <section id="moviesView" data-panel="movies">
+          <div class="page-heading"><div><span class="eyebrow">Collection</span><h2>Horror movies</h2></div><button id="addMovieBtn" class="button" type="button">＋ Add movie</button></div>
+          <div class="stats">
+            <div class="stat-card"><span>Total films</span><strong id="totalMovies">0</strong></div>
+            <div class="stat-card"><span>Published</span><strong id="publishedMovies">0</strong></div>
+            <div class="stat-card"><span>Average rating</span><strong id="averageRating">—</strong></div>
+          </div>
+          <div class="toolbar"><input id="movieSearch" type="search" placeholder="Search title, director, or year…" aria-label="Search movies"><span id="movieCount" class="muted"></span></div>
+          <div class="table-wrap"><table><thead><tr><th>Movie</th><th>Director</th><th>Year</th><th>Runtime</th><th>Rating</th><th>Status</th><th><span class="hidden">Actions</span></th></tr></thead><tbody id="movieRows"></tbody></table></div>
+        </section>
+        <section id="publishersView" data-panel="publishers" class="hidden">
+          <div class="page-heading"><div><span class="eyebrow">Partners</span><h2>Publishers</h2><p>Manage the studios and labels behind your collection.</p></div><button id="addPublisherBtn" class="button" type="button">＋ Add publisher</button></div>
+          <div id="publisherGrid" class="publisher-grid"></div>
+        </section>
+        <section id="subgenresView" data-panel="subgenres" class="hidden">
+          <div class="page-heading"><div><span class="eyebrow">Taxonomy</span><h2>Subgenres</h2><p>Organize your films by the kind of fear they deliver.</p></div><button id="addSubgenreBtn" class="button" type="button">＋ Add subgenre</button></div>
+          <div id="subgenreList" class="subgenre-list"></div>
+        </section>
+      </div>
+    </main>
+  </section>
+
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="presentation">
+    <section id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section>
+  </div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

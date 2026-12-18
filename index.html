@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>The Things I've Seen</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <section id="homeView" class="home-shell">
+    <header class="home-header">
+      <a class="brand" href="./index.html" aria-label="The Things I've Seen home">
+        <span class="brand-mark">✦</span><span class="brand-name">THE THINGS I'VE SEEN</span>
+      </a>
+      <div class="home-actions">
+        <span id="homeUserEmail" class="muted hidden"></span>
+        <a id="loginLink" class="button secondary" href="./login.html">Log In to Manage Website</a>
+        <a id="manageLink" class="button secondary hidden" href="./manage.html">Manage collection</a>
+        <button id="homeLogoutBtn" class="button secondary hidden" type="button">Sign out</button>
+      </div>
+    </header>
+    <main class="home-content">
+      <div id="homeNotice" class="notice hidden" role="status" aria-live="polite"></div>
+      <div class="page-heading home-heading">
+        <div><span class="eyebrow">My rated horror films</span><h1>The Things I've Seen</h1><p>The published films I've watched and rated.</p></div>
+        <span id="homeMovieCount" class="home-count"></span>
+      </div>
+      <div id="homeMovieGrid" class="home-movie-grid"></div>
+    </main>
+  </section>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script type="module" src="./home.js"></script>
+</body>
+</html>
